@@ -1,7 +1,7 @@
 # macOS and Logic transient state
 .DS_Store
-*.logicx/Alternatives/*/Autosave/
-*.logicx/Project File Backups/
+**/*.logicx/**/Autosave/
+**/*.logicx/**/Project File Backups/
 
 # Generated recordings and deliverables
 **/Audio Files/
@@ -23,4 +23,3 @@
 *.mp3
 *.m4a
 *.aac
-

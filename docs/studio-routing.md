@@ -57,12 +57,12 @@ If a delayed or comb-filtered second dry signal is heard, mute the Logic monitor
 | 13 | CUE PLAYBACK | Output 3–4 |
 | 14 | CUE VERB | Output 3–4 |
 | 15 | CUE DELAY | Output 3–4 |
-| 20 | DRUMS | MIX BUS |
-| 21 | BASS | MIX BUS |
-| 22 | GUITARS | MIX BUS |
-| 23 | KEYS | MIX BUS |
-| 24 | SYNTHS | MIX BUS |
-| 25 | VOCALS | MIX BUS |
+| 20 | VOCALS | MIX BUS |
+| 21 | DRUMS | MIX BUS |
+| 22 | BASS | MIX BUS |
+| 23 | GUITARS | MIX BUS |
+| 24 | KEYS | MIX BUS |
+| 25 | SYNTHS | MIX BUS |
 | 26 | FX-TEXTURES | MIX BUS |
 | 30 | MIX BUS | Stereo Output |
 | 40–46 | Seven family print taps | `No Output` print tracks |
@@ -81,4 +81,3 @@ Manual control changes:
 Audio-print track:
 Print date:
 ```
-
