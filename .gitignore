@@ -1,0 +1,26 @@
+# macOS and Logic transient state
+.DS_Store
+*.logicx/Alternatives/*/Autosave/
+*.logicx/Project File Backups/
+
+# Generated recordings and deliverables
+**/Audio Files/
+**/Audio/
+**/Bounces/
+**/Mixes/
+**/Stems/
+**/Freeze Files/
+**/Sampler Instruments/
+**/Ultrabeat Samples/
+
+# Audio media is deliberately kept outside Git. The blank template projects
+# and documentation remain versioned.
+*.wav
+*.wave
+*.aif
+*.aiff
+*.caf
+*.mp3
+*.m4a
+*.aac
+
