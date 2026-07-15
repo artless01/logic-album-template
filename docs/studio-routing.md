@@ -1,5 +1,75 @@
 # Studio Routing
 
+These diagrams separate the three signal paths so labels remain readable at normal Markdown widths. The song path handles creative routing and prints, the cue path handles independent headphone monitoring, and the album path handles sequencing and final delivery.
+
+## Signal-flow diagrams
+
+### Song routing and prints
+
+```mermaid
+flowchart LR
+    ANCHOR["Anchor tracks"] --> FAMILY["Family buses<br/>20–26"]
+    PROD["Production stacks"] --> FAMILY
+    DRUMS["Organic Drums"] --> FAMILY
+    HARDWARE["Hardware audio prints"] --> FAMILY
+
+    FAMILY --> MIX["Bus 30<br/>MIX BUS"]
+    MIX --> STEREO["Stereo Output"]
+    STEREO --> MONITORS["Outputs 1–2<br/>Monitors"]
+
+    REF["Reference"] --> STEREO
+
+    FAMILY --> STEMTAPS["Buses 40–46"]
+    STEMTAPS --> STEMPRINTS["Family prints<br/>No Output"]
+
+    MIX --> MIXTAP["Bus 47"]
+    MIXTAP --> MIXPRINT["Full-mix print<br/>No Output"]
+```
+
+### Headphone cue monitoring
+
+```mermaid
+flowchart LR
+    INPUT1["Input 1<br/>Mic"] --> DIRECT["Focusrite dry mix"]
+    INPUT2["Input 2<br/>DI"] --> DIRECT
+    DIRECT --> PHONES["Outputs 3–4<br/>Headphones"]
+
+    MIX["MIX BUS"] --> PLAYBACK["Bus 13<br/>Cue playback"]
+    PLAYBACK --> PHONES
+
+    INPUT1 --> VOCALWET["MON VOCAL WET"]
+    INPUT2 --> DIWET["MON DI WET"]
+
+    VOCALWET --> VERB["Bus 14<br/>Cue verb"]
+    VOCALWET --> DELAY["Bus 15<br/>Cue delay"]
+    DIWET --> VERB
+    DIWET --> DELAY
+
+    VERB --> PHONES
+    DELAY --> PHONES
+```
+
+### Album assembly
+
+```mermaid
+flowchart LR
+    MIXES["Approved song mixes"] --> LANES["16 song lanes"]
+    LANES --> ALBUM["ALBUM MIX"]
+
+    TRANS["Transitions"] --> ALBUM
+    ALBUM --> PROCESS["Album processing<br/>and metering"]
+    PROCESS --> OUTPUT["Stereo Output"]
+
+    REFERENCES["Album references"] --> OUTPUT
+
+    ALBUM --> PRINTTAP["Bus 40"]
+    PRINTTAP --> MASTER["Print album master<br/>No Output"]
+
+    NOTES["Sequence notes<br/>No Output"] -.-> LANES
+```
+
+The direct Focusrite path is the only dry live-monitoring path. Logic contributes playback and wet-only comfort effects. Print tracks use `No Output` so recorded prints cannot double the monitored signal.
+
 ## Clarett+ 2Pre
 
 The headphone output always follows analog outputs 3–4. This configuration uses that fixed relationship intentionally.

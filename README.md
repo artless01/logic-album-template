@@ -6,10 +6,22 @@ A progressive-reveal Logic Pro 12.3 system for writing, producing, mixing, and a
 
 - `templates/Logic Album - Song.logicx` — one evolving project per song.
 - `templates/Logic Album - Assembly.logicx` — sequencing, transitions, album processing, and delivery.
+- `docs/template-user-guide.md` — practical start-to-finish operating guide for both templates.
 - `docs/studio-routing.md` — Clarett+ 2Pre, MiniFreak, MX61, bus, and print routing.
 - `docs/acceptance-checklist.md` — required validation before installing or copying the templates.
 
 The validated templates are copied to Logic's user Project Templates directory for everyday use. The versions in this repository remain the canonical blank projects.
+
+## Quick start
+
+1. Create a new song from `Logic Album - Song`; do not record directly into the canonical repository copy.
+2. Immediately save it as `NN - Title/NN - Title v001.logicx`.
+3. Confirm 48 kHz, 24-bit recording, Clarett inputs 1–2, and the independent headphone cue on outputs 3–4.
+4. Write with the visible anchor tracks. Reveal production stacks only when the arrangement needs them.
+5. Route every source to one family bus, then mix through `MIX BUS` without final loudness limiting.
+6. Print an approved stereo mix and optional family stems, then sequence those files in `Logic Album - Assembly`.
+
+See the [Template User Guide](docs/template-user-guide.md) for detailed workflows and the [Studio Routing reference](docs/studio-routing.md) for signal-flow diagrams and bus assignments.
 
 ## Album constants
 
@@ -50,4 +62,3 @@ Each approved song produces:
 - lightweight QC listening copy
 
 Distribution derivatives are made from the approved album master. Song projects do not contain final loudness limiting.
-
